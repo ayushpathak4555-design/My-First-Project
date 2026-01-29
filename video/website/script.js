@@ -1,0 +1,3 @@
+alert(
+    "lets begin journey"
+)
